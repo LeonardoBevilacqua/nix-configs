@@ -38,3 +38,5 @@ Desktop used for development and entertainment.
             swayDesktopModule = config.flake.modules.nixos.sway-desktop;
         };
     ```
+- 2026-11-29:
+    - Removed the custom package for `hardware.nvidia`
