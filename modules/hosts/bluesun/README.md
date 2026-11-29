@@ -14,35 +14,41 @@ Desktop used for development and entertainment.
     - `evaluation warning: leodev profile: The value 'gnome' for option 'qt.platformTheme' is deprecated. Use 'adwaita' instead.`
 - [x] Update DNS server.
 - [x] Based on (Nixmap - NixOS users)[https://vimjoyer.com/nixmap/#nixos-users], add the `description` for each user to have a better display name.
-- [ ] `nixos-26.11` is available, update to it.
+- [x] `nixos-26.11` is available, update to it.
     - Expected changes:
         - nvidia driver version 620.73.04.
         - cosmic desktop:
         ```bash
-        cosmic-session-1.2.0
-        cosmic-reader-0-unstable-2026-06-06
-        cosmic-settings-daemon-1.2.0
-        cosmic-comp-1.2.0
-        cosmic-bg-1.2.0
-        cosmic-applets-1.2.0
-        cosmic-settings-1.2.0
-        cosmic-screenshot-1.2.0
-        cosmic-initial-setup-1.2.0
-        cosmic-player-1.2.0
-        cosmic-launcher-1.2.0
-        xdg-desktop-portal-cosmic-1.2.0
-        cosmic-workspaces-epoch-1.2.0
-        cosmic-applibrary-1.2.0
-        cosmic-osd-1.2.0
-        cosmic-randr-1.2.0
-        cosmic-notifications-1.2.0
-        cosmic-icons-1.2.0
-        cosmic-idle-1.2.0
-        cosmic-wallpapers-1.2.0
-        cosmic-greeter-1.2.0
-        cosmic-files-1.2.0
-        cosmic-edit-1.2.0
-        cosmic-panel-1.2.0
+        cosmic-applets-1.2.0 -> cosmic-applets-1.11.0
+        cosmic-applibrary-1.2.0 -> cosmic-app-library-1.11.0
+        cosmic-bg-1.2.0 -> cosmic-bg-1.11.0
+        cosmic-comp-1.2.0 -> cosmic-comp-1.11.0
+        cosmic-edit-1.2.0 -> cosmic-edit-1.11.0
+        cosmic-files-1.2.0 -> cosmic-files-1.11.0
+        cosmic-greeter-1.2.0 -> cosmic-greeter-1.11.0
+        cosmic-icons-1.2.0 -> cosmic-icons-1.11.0
+        cosmic-idle-1.2.0 -> cosmic-idle-1.11.0
+        cosmic-initial-setup-1.2.0 -> cosmic-initial-setup-1.11.0
+        cosmic-launcher-1.2.0 -> cosmic-launcher-1.11.0
+        cosmic-notifications-1.2.0 -> cosmic-notifications-1.11.0
+        cosmic-osd-1.2.0 -> cosmic-osd-1.11.0
+        cosmic-panel-1.2.0 -> cosmic-panel-1.11.0
+        cosmic-player-1.2.0 -> cosmic-player-1.11.0
+        cosmic-randr-1.2.0 -> cosmic-randr-1.11.0
+        cosmic-reader-0-unstable-2026-06-06 -> cosmic-reader-0-unstable-2026-10-20
+        cosmic-screenshot-1.2.0 -> cosmic-screenshot-1.11.0
+        cosmic-session-1.2.0 -> cosmic-session-1.11.0
+        cosmic-settings-1.2.0 -> cosmic-settings-1.11.0
+        cosmic-settings-daemon-1.2.0 -> cosmic-settings-daemon-1.11.0
+        cosmic-wallpapers-1.2.0 -> cosmic-wallpapers-1.11.0
+        cosmic-workspaces-epoch-1.2.0 -> cosmic-workspaces-epoch-1.11.0
+        xdg-desktop-portal-cosmic-1.2.0 -> xdg-desktop-portal-cosmic-1.11.0
+
+        # new
+        cosmic-monitor-1.11.0
+        cosmic-osk-1.11.0
+        cosmic-sound-theme-1.11.0
+        cosmic-viewer-1.11.0
         ```
 
 ## History
