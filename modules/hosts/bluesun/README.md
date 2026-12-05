@@ -50,6 +50,7 @@ Desktop used for development and entertainment.
         cosmic-sound-theme-1.11.0
         cosmic-viewer-1.11.0
         ```
+- [ ] Fix warnings and home manager version.
 
 ## History
 
@@ -76,3 +77,19 @@ Desktop used for development and entertainment.
     ```
 - 2026-11-29:
     - Removed the custom package for `hardware.nvidia`
+- 2026-12-05:
+    - Replacing `podman` with `docker` due to issues with compatibility. If I decided to used as rootless:
+    ```nix
+    virtualisation.docker = {
+      enable = false; # Do NOT enable the system-wide rootful daemon
+      rootless = {
+        enable = true;
+        setSocketVariable = true; # Automatically sets DOCKER_HOST for your user session
+      };
+    };
+    ```
+    ```bash
+    systemctl --user start docker
+    sudo loginctl enable-linger leodev
+    ```
+
