@@ -2,6 +2,26 @@
 
 Desktop used for development and entertainment.
 
+## Notes
+
+### Firewall
+
+NixOS allow to temporary open port without modifying the configuration by using the `nixos-firewall-tool`.
+
+- We can open a port with the command:
+```bash
+sudo nixos-firewall-tool open tcp 3000 # or
+sudo nixos-firewall-tool open udp 3000
+```
+- We can see the rules added with the command:
+```bash
+sudo nixos-firewall-tool show
+```
+- We can reset the changed and revert the firewall to the state defined in the configuration with the command:
+```bash
+sudo nixos-firewall-tool reset
+```
+
 ## TODO
 
 - [ ] Refactor sway specialisation:
